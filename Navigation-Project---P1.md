@@ -8,4 +8,4 @@ Episode 500	Average Score: 11.98
 Episode 572	Average Score: 13.00
 Environment solved in 472 episodes!	Average Score: 13.00
 ```
-![](/learning_rate_mse_dqn.png)
+![](https://github.com/kejohns19/Udacity_DRLN/blob/master/learning_rate_mse_dqn.png?raw=true)
