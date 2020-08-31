@@ -8,6 +8,4 @@ Episode 500	Average Score: 11.98
 Episode 572	Average Score: 13.00
 Environment solved in 472 episodes!	Average Score: 13.00
 ```
-
-
-insert learning_rate_mse_rqn.png
+![](/learning_rate_mse_dqn.png)
