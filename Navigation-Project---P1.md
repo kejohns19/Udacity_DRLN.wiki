@@ -16,6 +16,9 @@ Episode 100	Average Score: 0.90
 Episode 200	Average Score: 3.45
 Episode 300	Average Score: 7.80
 Episode 400	Average Score: 10.53
+
+Using Smoothed L1 loss instead of MSE:
+
 Episode 465	Average Score: 13.00
 Environment solved in 365 episodes!	Average Score: 13.00
 ```
