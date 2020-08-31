@@ -18,7 +18,5 @@ Episode 300	Average Score: 7.80
 Episode 400	Average Score: 10.53
 Episode 465	Average Score: 13.00
 Environment solved in 365 episodes!	Average Score: 13.00
-
-learning_rate_mse_dqn_bs32.png
-
 ```
+![](https://github.com/kejohns19/Udacity_DRLN/blob/master/learning_rate_mse_dqn_bs32.png?raw=true)
