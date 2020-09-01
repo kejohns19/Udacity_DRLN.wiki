@@ -8,7 +8,7 @@ LR = 5e-4               # learning rate
 UPDATE_EVERY = 2        # how often to update the network
 ```
 The QNetwork model is comprised of three fully connected layers with ReLU activation between both the first and second layers:
-```
+```python
 class QNetwork(nn.Module):
     """Actor (Policy) Model."""
 
@@ -37,7 +37,7 @@ class QNetwork(nn.Module):
 I used values of 64 for both the hidden layers.
 
 I created a DQN function in the Navigation jupyter notebook (copied below) to broker between the learning agent and the environment.  
-```
+```python
 def dqn(n_episodes=2000, max_t=1000, eps_start=1.0, eps_end=0.01, eps_decay=0.995):
     """Deep Q-Learning.
     
@@ -120,7 +120,7 @@ Environment solved in 402 episodes!	Average Score: 13.13
 ![](https://github.com/kejohns19/Udacity_DRLN/blob/master/images/learning_rate_mse_dqn_smoothed_L1.png?raw=true)
 
 I updated the DQN agent to Double DQN Learning by inserting the following code in the learn function for the agent:
-```
+```python
         #################Updates for Double DQN learning###########################
         self.qnetwork_local.eval()
         with torch.no_grad():
