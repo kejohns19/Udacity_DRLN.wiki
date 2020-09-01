@@ -60,3 +60,13 @@ Environment solved in 365 episodes!	Average Score: 13.00
 ![](https://github.com/kejohns19/Udacity_DRLN/blob/master/images/learning_rate_mse_dqn_bs32.png?raw=true)
 
 Using Smoothed L1 loss instead of MSE ```loss = F.smooth_l1_loss(Q_expected, Q_targets)```
+```
+Episode 100	Average Score: 0.53
+Episode 200	Average Score: 4.72
+Episode 300	Average Score: 7.23
+Episode 400	Average Score: 10.27
+Episode 500	Average Score: 12.95
+Episode 502	Average Score: 13.13
+Environment solved in 402 episodes!	Average Score: 13.13
+```
+![](https://github.com/kejohns19/Udacity_DRLN/blob/master/images/learning_rate_mse_dqn_smooth_L1.png?raw=true)
