@@ -1,1 +1,1 @@
-Welcome to the Udacity_DRLN wiki!
+Project reports are included in the side bar.
