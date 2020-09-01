@@ -70,3 +70,23 @@ Episode 502	Average Score: 13.13
 Environment solved in 402 episodes!	Average Score: 13.13
 ```
 ![](https://github.com/kejohns19/Udacity_DRLN/blob/master/images/learning_rate_mse_dqn_smoothed_L1.png?raw=true)
+
+Finally I updated the DQN agent to Double DQN Learning by inserting the following code in the learn function for the agent:
+```
+        #################Updates for Double DQN learning###########################
+        self.qnetwork_local.eval()
+        with torch.no_grad():
+            actions_q_local = self.qnetwork_local(next_states).detach().max(1)[1].unsqueeze(1).long()
+            Q_targets_next = self.qnetwork_target(next_states).gather(1,actions_q_local)
+        self.qnetwork_local.train()
+        ############################################################################
+
+        # Compute Q targets for current states 
+        Q_targets = rewards + (gamma * Q_targets_next * (1 - dones))
+        
+        # Get expected Q values from local model
+        Q_expected = self.qnetwork_local(states).gather(1, actions)
+
+        # Compute loss
+        loss = F.mse_loss(Q_expected, Q_targets)
+```
