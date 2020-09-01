@@ -69,4 +69,4 @@ Episode 500	Average Score: 12.95
 Episode 502	Average Score: 13.13
 Environment solved in 402 episodes!	Average Score: 13.13
 ```
-![](https://github.com/kejohns19/Udacity_DRLN/blob/master/images/learning_rate_mse_dqn_smooth_L1.png?raw=true)
+![](https://github.com/kejohns19/Udacity_DRLN/blob/master/images/learning_rate_mse_dqn_smoothed_L1.png?raw=true)
